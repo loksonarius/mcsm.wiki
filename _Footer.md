@@ -1,1 +1,1 @@
-**[🏠 Wiki Home]() |  [📂 Repo Root]() |  [🎁 Contributing]() |  [🤝 Guidelines]()**
+**[🏠 Wiki Home](https://github.com/loksonarius/mcsm/wiki) |  [📂 Repo Root](https://github.com/loksonarius/mcsm) |  [🎁 Contributing](https://github.com/loksonarius/mcsm/blob/main/CONTRIBUTING.md) |  [🤝 Guidelines](https://github.com/loksonarius/mcsm/blob/main/GUIDELINES.md)**
